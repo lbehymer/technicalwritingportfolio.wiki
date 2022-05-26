@@ -8,4 +8,4 @@ Here is my documentation.
 | Task | Use it to answer "How to do this?" |
 | Reference | Use it to provide additional information |
 
-![image](https://github.com/lbehymer/technicalwritingportfolio/blob/main/266058-ultroscookieultros.gif)
+![This is an octopus](https://github.com/lbehymer/technicalwritingportfolio/blob/main/266058-ultroscookieultros.gif)
